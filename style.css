@@ -1,0 +1,87 @@
+:root{
+--brand-orange:#e85a1a;
+--muted:#6c757d;
+}
+
+body{
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+background: #fafafa;
+}
+
+.topbar{
+background: var(--brand-orange);
+color: #fff;
+}
+
+.logo img{
+max-height:40px;
+}
+
+.categories .nav{
+white-space:nowrap;
+}
+
+.info-strip{
+background:#f1f1f1;
+border-radius:8px;
+}
+
+.product-card .card-img-top{
+object-fit:cover;
+height:180px;
+}
+
+.btn-orange, .btn-primary{
+background:var(--brand-orange);
+color:white;
+border:none;
+}
+
+.floating-actions{
+position:fixed;
+right:18px;
+bottom:18px;
+display:flex;
+flex-direction:column;
+gap:12px;
+z-index:1050;
+}
+.floating-actions .btn{
+width:56px;
+height:56px;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 6px 12px rgba(0,0,0,.12);
+}
+.floating-actions .whatsapp{background:#25D366;color:white;border:none}
+.floating-actions .support{background:var(--brand-orange);color:white;border:none}
+
+/* Modal tamanho*/
+.product-modal-content{
+border-radius:10px;
+}
+@media (min-width: 992px){
+.modal-dialog.modal-lg{
+max-width:900px;
+}
+}
+@media (max-width: 576px){
+.product-card .card-img-top{height:140px}
+.modal-dialog{max-width:360px}
+.modal-content{border-radius:12px}
+}
+
+.product-thumbs img{width:64px;height:48px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent}
+.product-thumbs img.active{border-color:var(--brand-orange)}
+
+/* titulo tamanho responsivo */
+.card-title{font-size:0.95rem}
+
+/* Acessibilidade e polimento */
+.btn:focus{outline:3px solid rgba(232,90,26,0.18); outline-offset:2px;}
+.carousel-inner img{border-radius:6px;}
+.modal-body .accordion-button{font-weight:600;}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#ddd;border-radius:6px}
+::-webkit-scrollbar-track{background:transparent}
